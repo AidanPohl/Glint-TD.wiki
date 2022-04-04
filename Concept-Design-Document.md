@@ -18,7 +18,7 @@
 ## High Concept
 Glint TD is a top-down 2D tower defense game in which you help defend Glint from the forces of darkness. Players must place down defensive towers along the trail leading from the endless gloom to Glint to cut down the shadow creatures trying to snuff out the last of the worlds light.
 
-> [TAGLINE - Something with a light pun maybe]
+> Fight back against the hordes of darkness. 
 
 ## Unique Selling Points
 > Several unique enemy types
