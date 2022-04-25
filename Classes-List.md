@@ -14,8 +14,8 @@ List of all Script Classes in the Game, and their purpose / description
 # Enemies - Jason Alfrey
 * WaveBehavior - Spawn enemy waves on the map according to certain parameters. 
 * SpawnEnemy - Add the enemy to the map through instantiation of the enemy prefab. 
-
-Garron Denney 
-
-Xingzhou Li 
+# Technical - Garron Denney 
+* DragAndDrop
+* Radius
+* SpawnGameObject
 
