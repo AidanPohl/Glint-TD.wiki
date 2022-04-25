@@ -37,3 +37,9 @@
 # Miscellaneous 
 * Documentation should take the form of a header comment at the top of each file indicating who last created, as well
   as who last edited the file and when. The header comment also includes a short class synopsis. 
+
+## External Libraries and Assets
+
+## Game Glossary
+
+## UML Diagram
