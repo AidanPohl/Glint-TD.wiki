@@ -10,11 +10,11 @@
 * Changing Map Size
 * Tower targeting
 
-##Roles
-*Jason Alfrey - Level Development, Enemy Behavior, Wave Creation
-*Aidan Pohl - Artwork, Tower Mechanics, Sound, Game Management, Logic, Level Design
-*Garron Denney - Enemy Spawning, Technical Fixes
-*Xingzhou Li - Enemy Logic
+## Roles
+* Jason Alfrey - Level Development, Enemy Behavior, Wave Creation
+* Aidan Pohl - Artwork, Tower Mechanics, Sound, Game Management, Logic, Level Design
+* Garron Denney - Enemy Spawning, Technical Fixes
+* Xingzhou Li - Enemy Logic
 
 ## Code Conventions
 # Naming
