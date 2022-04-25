@@ -56,5 +56,5 @@
 ## UML Diagram
 
 ## Branching Policy
-*  The branching policy for the project subsisted of separate branches for each member of the project. Specific contributions were made based on group member task lists. Merges were tested on regular intervals to ensure compatibility with the rest of the project. The main branch contains the completed project. The branches were named 
+*  The branching policy for the project subsisted of separate branches for each member of the project. Specific contributions were made based on group member task lists. Merges were tested on regular intervals to ensure compatibility with the rest of the project. The main branch contains the completed project. The branches were named according to each member's name. 
 
