@@ -9,6 +9,13 @@
 * High number of temporary game objects (implement pooling?)
 * Changing Map Size
 * Tower targeting
+
+##Roles
+*Jason Alfrey - Level Development, Enemy Behavior, Wave Creation
+*Aidan Pohl - Artwork, Tower Mechanics, Sound, Game Management, Logic, Level Design
+*Garron Denney - Enemy Spawning, Technical Fixes
+*Xingzhou Li - Enemy Logic
+
 ## Code Conventions
 # Naming
 * All variables should be in camel case (i.e _maxHealth_)
@@ -39,7 +46,15 @@
   as who last edited the file and when. The header comment also includes a short class synopsis. 
 
 ## External Libraries and Assets
-
+*  The external libraries used in this project are. 
 ## Game Glossary
+*  Tower - A place-able entity which possesses specific abilities depending on its attributes to destroy enemies. Towers must not be placed on one another.
+*  Path - The trail along which the enemies follow, from the spawn point to the end of the map. Towers are unable to be placed on the path. 
+*  Enemy - The entities which travel along the path. The players must place towers to damage enemies before they are able to reach the end of the map. 
+*  Wave - A collection of enemies with specific attributes. As the waves become higher, the number and frequency of enemies which spawn will increase.
 
 ## UML Diagram
+
+## Branching Policy
+*  The branching policy for the project subsisted of separate branches for each member of the project. Specific contributions were made based on group member task lists. Merges were tested on regular intervals to ensure compatibility with the rest of the project. The main branch contains the completed project. The branches were named 
+
