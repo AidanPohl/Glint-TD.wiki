@@ -1,3 +1,4 @@
+# Internal Assets
 ## Jason Alfrey
 * PathNode - Invisible waypoint for enemies to follow along the path.
 * mat_enemy - Material for the generic enemy entity. 
@@ -17,3 +18,11 @@
 
 ## Xingzhou Li
 * Enemy clone 
+
+***
+# External Assets
+* Pulse Sound: https://freesound.org/people/ryusa/sounds/531093/
+* Laser Sound: https://freesound.org/people/jobro/sounds/134768/
+* Explosion Sound: https://directory.audio/sound-effects/weapons/527-big-explosion-distant
+* Beam Sound: https://directory.audio/sound-effects/weapons/564-laser-gun
+* Bomb Sound: https://directory.audio/sound-effects/cartoon/967-pop
